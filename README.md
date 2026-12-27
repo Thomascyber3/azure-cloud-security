@@ -265,3 +265,64 @@ The supporting cloud security research strengthened my understanding of shared r
 ---
 
 All laboratory activities were conducted within authorized academic environments for educational and defensive cybersecurity purposes.
+
+## Supporting Lab Evidence
+
+### 1. Node.js Environment Configuration
+
+Verified the installed Node.js and npm versions
+within the Azure-hosted Ubuntu environment.
+
+![Node.js Configuration](azure-node-npm-versions.png)
+
+### 2. MySQL Database Configuration
+
+Verified the database table structure and configured
+the required fields and primary key.
+
+![Database Schema](mysql-database-schema.png)
+
+### 3. Least-Privilege Database Access
+
+Assigned database-specific permissions to a
+dedicated application account.
+
+![Database Permissions](mysql-scoped-permissions.png)
+
+### 4. Application Deployment
+
+Initiated the Node.js application within the
+Linux cloud environment.
+
+![Application Startup](node-application-startup.png)
+
+### 5. Database Record Verification
+
+Verified that application-generated data was
+successfully stored in the MySQL database.
+
+![Record Verification](mysql-record-verification.png)
+
+### 6. Database Record Deletion
+
+Verified the database contents following the
+application's record deletion operation.
+
+![Record Deletion](mysql-record-deletion.png)
+
+### 7. Initial Vulnerability Assessment
+
+Identified 17 dependency vulnerabilities during
+the initial npm package installation.
+
+![Initial Vulnerability Assessment](npm-initial-audit.png)
+
+### 8. Vulnerability Remediation Results
+
+Reduced dependency vulnerabilities from 17 to 4,
+representing a 76.5% reduction.
+
+Three high-severity and one critical vulnerability
+remained and required further remediation.
+
+![Remediation Results](npm-remediation-results.png)
